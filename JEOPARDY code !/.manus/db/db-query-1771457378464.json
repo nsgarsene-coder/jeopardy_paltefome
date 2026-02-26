@@ -1,0 +1,150 @@
+{
+  "query": "SELECT id, category, question, answer, round FROM questions WHERE category LIKE '%HETIC%' OR question LIKE '%HETIC%' LIMIT 20;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3FUuSmx6ePByX4k.a47ebae9a78c --database mKyCAkvUyHbpVXsGoSVwxt --execute SELECT id, category, question, answer, round FROM questions WHERE category LIKE '%HETIC%' OR question LIKE '%HETIC%' LIMIT 20;",
+  "rows": [
+    {
+      "id": "1",
+      "category": "Histoire d'HETIC",
+      "question": "Fondée en 2002, cette école tire son nom de l'acronyme de \"Hautes Études des Technologies de l'Information et de la Communication\".",
+      "answer": "Qu'est-ce que HETIC ?",
+      "round": "round1"
+    },
+    {
+      "id": "2",
+      "category": "Histoire d'HETIC",
+      "question": "C'est le slogan historique de l'école, qui résume son positionnement unique du futur à la croisée des mondes du web.",
+      "answer": "Qu'est-ce que \"Venez devancer l'avenir\" ?",
+      "round": "round1"
+    },
+    {
+      "id": "3",
+      "category": "Histoire d'HETIC",
+      "question": "Créée en 2004 par un Héticien, cette association fonctionne comme un cabinet de conseil et est membre de la Confédération Nationale des Junior-Entreprises.",
+      "answer": "Qu'est-ce que Synerg'hetic ?",
+      "round": "round1"
+    },
+    {
+      "id": "4",
+      "category": "Histoire d'HETIC",
+      "question": "Il a été le directeur emblématique de l'école de 2002 à 2019, prônant les valeurs de rigueur, d'enthousiasme et de cohésion.",
+      "answer": "Qui est Jean-Christophe Beaux ?",
+      "round": "round1"
+    },
+    {
+      "id": "5",
+      "category": "Histoire d'HETIC",
+      "question": "En 2013, HETIC a été élue meilleure école web française par ce célèbre quotidien national.",
+      "answer": "Qu'est-ce que Le Figaro ?",
+      "round": "round1"
+    },
+    {
+      "id": "31",
+      "category": "Histoire d'HETIC",
+      "question": "C'est la ville où est situé le campus historique d'HETIC, au 27 bis rue du Progrès.",
+      "answer": "Qu'est-ce que Montreuil ?",
+      "round": "round2"
+    },
+    {
+      "id": "32",
+      "category": "Histoire d'HETIC",
+      "question": "En 2017, HETIC a inauguré une antenne internationale dans cette ville indienne, surnommée la \"Silicon Valley de l'Inde\".",
+      "answer": "Qu'est-ce que Bangalore ?",
+      "round": "round2"
+    },
+    {
+      "id": "33",
+      "category": "Histoire d'HETIC",
+      "question": "Ce titre, certifié par l'État au plus haut niveau (Niveau 7), est délivré à la fin du cursus Grande École.",
+      "answer": "Qu'est-ce que le titre d' \"Expert en Ingénierie et Management de la Communication Numérique\" ?",
+      "round": "round2"
+    },
+    {
+      "id": "34",
+      "category": "Histoire d'HETIC",
+      "question": "Il est l'actuel directeur général d'HETIC et fait également partie des anciens élèves de l'école (promotion 2011).",
+      "answer": "Qui est Alexandre Sigoigne ?",
+      "round": "round2"
+    },
+    {
+      "id": "35",
+      "category": "Histoire d'HETIC",
+      "question": "HETIC a été fondée par un trio illustrant sa nature hybride : un graphiste, un réalisateur/producteur et cet entrepreneur, aujourd'hui président de Galileo Global Education.",
+      "answer": "Qui est Marc-François Mignot-Mahon ?",
+      "round": "round2"
+    },
+    {
+      "id": "61",
+      "category": "Histoire d'HETIC",
+      "question": "La première promotion d'HETIC, en 2002, ne comptait que ce nombre d'étudiants.",
+      "answer": "Qu'est-ce que 17 ?",
+      "round": "round1"
+    },
+    {
+      "id": "62",
+      "category": "Histoire d'HETIC",
+      "question": "HETIC fait partie de ce grand groupe d'enseignement supérieur privé, leader mondial de l'éducation.",
+      "answer": "Qu'est-ce que Galileo Global Education ?",
+      "round": "round1"
+    },
+    {
+      "id": "63",
+      "category": "Histoire d'HETIC",
+      "question": "C'est le nom du cofondateur de HETIC qui était graphiste et illustrateur de presse.",
+      "answer": "Qui est Denys Chomel ?",
+      "round": "round1"
+    },
+    {
+      "id": "64",
+      "category": "Histoire d'HETIC",
+      "question": "Entre 2002 et 2008, l'entrée à HETIC se faisait à ce niveau d'études.",
+      "answer": "Qu'est-ce que Bac+2 ?",
+      "round": "round1"
+    },
+    {
+      "id": "65",
+      "category": "Histoire d'HETIC",
+      "question": "En 2004, ce pourcentage des étudiants de la promotion 2008-2011 ont créé leur propre entreprise.",
+      "answer": "Qu'est-ce que 12 % ?",
+      "round": "round1"
+    },
+    {
+      "id": "91",
+      "category": "Histoire d'HETIC",
+      "question": "C'est le pourcentage d'étudiants de la promotion 2008-2011 qui ont été embauchés dès la sortie de l'école.",
+      "answer": "Qu'est-ce que 83 % ?",
+      "round": "round2"
+    },
+    {
+      "id": "92",
+      "category": "Histoire d'HETIC",
+      "question": "HETIC a été fondée en même temps que ce événement technologique majeur qui a marqué l'éclatement de la \"Bulle Internet\".",
+      "answer": "Qu'est-ce que l'éclatement de la bulle Internet (2000-2002) ?",
+      "round": "round2"
+    },
+    {
+      "id": "93",
+      "category": "Histoire d'HETIC",
+      "question": "C'est le nom du cofondateur de HETIC qui était réalisateur et producteur.",
+      "answer": "Qui est Jérôme Kanapa ?",
+      "round": "round2"
+    },
+    {
+      "id": "94",
+      "category": "Histoire d'HETIC",
+      "question": "En 2008, le cursus central de HETIC devient accessible à ce niveau d'études.",
+      "answer": "Qu'est-ce que post-bac ?",
+      "round": "round2"
+    },
+    {
+      "id": "95",
+      "category": "Histoire d'HETIC",
+      "question": "C'est le nombre d'années que HETIC a d'expérience dans l'enseignement des métiers du numérique.",
+      "answer": "Qu'est-ce que 20+ ans (ou plus de 20 ans) ?",
+      "round": "round2"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tcategory\tquestion\tanswer\tround\n1\tHistoire d'HETIC\tFondée en 2002, cette école tire son nom de l'acronyme de \"Hautes Études des Technologies de l'Information et de la Communication\".\tQu'est-ce que HETIC ?\tround1\n2\tHistoire d'HETIC\tC'est le slogan historique de l'école, qui résume son positionnement unique du futur à la croisée des mondes du web.\tQu'est-ce que \"Venez devancer l'avenir\" ?\tround1\n3\tHistoire d'HETIC\tCréée en 2004 par un Héticien, cette association fonctionne comme un cabinet de conseil et est membre de la Confédération Nationale des Junior-Entreprises.\tQu'est-ce que Synerg'hetic ?\tround1\n4\tHistoire d'HETIC\tIl a été le directeur emblématique de l'école de 2002 à 2019, prônant les valeurs de rigueur, d'enthousiasme et de cohésion.\tQui est Jean-Christophe Beaux ?\tround1\n5\tHistoire d'HETIC\tEn 2013, HETIC a été élue meilleure école web française par ce célèbre quotidien national.\tQu'est-ce que Le Figaro ?\tround1\n31\tHistoire d'HETIC\tC'est la ville où est situé le campus historique d'HETIC, au 27 bis rue du Progrès.\tQu'est-ce que Montreuil ?\tround2\n32\tHistoire d'HETIC\tEn 2017, HETIC a inauguré une antenne internationale dans cette ville indienne, surnommée la \"Silicon Valley de l'Inde\".\tQu'est-ce que Bangalore ?\tround2\n33\tHistoire d'HETIC\tCe titre, certifié par l'État au plus haut niveau (Niveau 7), est délivré à la fin du cursus Grande École.\tQu'est-ce que le titre d' \"Expert en Ingénierie et Management de la Communication Numérique\" ?\tround2\n34\tHistoire d'HETIC\tIl est l'actuel directeur général d'HETIC et fait également partie des anciens élèves de l'école (promotion 2011).\tQui est Alexandre Sigoigne ?\tround2\n35\tHistoire d'HETIC\tHETIC a été fondée par un trio illustrant sa nature hybride : un graphiste, un réalisateur/producteur et cet entrepreneur, aujourd'hui président de Galileo Global Education.\tQui est Marc-François Mignot-Mahon ?\tround2\n61\tHistoire d'HETIC\tLa première promotion d'HETIC, en 2002, ne comptait que ce nombre d'étudiants.\tQu'est-ce que 17 ?\tround1\n62\tHistoire d'HETIC\tHETIC fait partie de ce grand groupe d'enseignement supérieur privé, leader mondial de l'éducation.\tQu'est-ce que Galileo Global Education ?\tround1\n63\tHistoire d'HETIC\tC'est le nom du cofondateur de HETIC qui était graphiste et illustrateur de presse.\tQui est Denys Chomel ?\tround1\n64\tHistoire d'HETIC\tEntre 2002 et 2008, l'entrée à HETIC se faisait à ce niveau d'études.\tQu'est-ce que Bac+2 ?\tround1\n65\tHistoire d'HETIC\tEn 2004, ce pourcentage des étudiants de la promotion 2008-2011 ont créé leur propre entreprise.\tQu'est-ce que 12 % ?\tround1\n91\tHistoire d'HETIC\tC'est le pourcentage d'étudiants de la promotion 2008-2011 qui ont été embauchés dès la sortie de l'école.\tQu'est-ce que 83 % ?\tround2\n92\tHistoire d'HETIC\tHETIC a été fondée en même temps que ce événement technologique majeur qui a marqué l'éclatement de la \"Bulle Internet\".\tQu'est-ce que l'éclatement de la bulle Internet (2000-2002) ?\tround2\n93\tHistoire d'HETIC\tC'est le nom du cofondateur de HETIC qui était réalisateur et producteur.\tQui est Jérôme Kanapa ?\tround2\n94\tHistoire d'HETIC\tEn 2008, le cursus central de HETIC devient accessible à ce niveau d'études.\tQu'est-ce que post-bac ?\tround2\n95\tHistoire d'HETIC\tC'est le nombre d'années que HETIC a d'expérience dans l'enseignement des métiers du numérique.\tQu'est-ce que 20+ ans (ou plus de 20 ans) ?\tround2\n",
+  "stderr": "",
+  "execution_time_ms": 99
+}

@@ -1,0 +1,330 @@
+{
+  "query": "SELECT id, eventId, category, value, question, answer FROM questions WHERE category = \"Histoire d'HETIC\" ORDER BY eventId, value;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3FUuSmx6ePByX4k.a47ebae9a78c --database mKyCAkvUyHbpVXsGoSVwxt --execute SELECT id, eventId, category, value, question, answer FROM questions WHERE category = \"Histoire d'HETIC\" ORDER BY eventId, value;",
+  "rows": [
+    {
+      "id": "1",
+      "eventId": "1",
+      "category": "Histoire d'HETIC",
+      "value": "200",
+      "question": "Cette année marque la fondation de l'école HETIC à Montreuil",
+      "answer": "Qu'est-ce que 1998 ?"
+    },
+    {
+      "id": "2",
+      "eventId": "1",
+      "category": "Histoire d'HETIC",
+      "value": "400",
+      "question": "Ce quartier parisien limitrophe abrite le campus principal d'HETIC depuis sa création",
+      "answer": "Qu'est-ce que Montreuil ?"
+    },
+    {
+      "id": "31",
+      "eventId": "1",
+      "category": "Histoire d'HETIC",
+      "value": "400",
+      "question": "Ce quartier parisien limitrophe abrite le campus principal d'HETIC depuis sa création",
+      "answer": "Qu'est-ce que Montreuil ?"
+    },
+    {
+      "id": "3",
+      "eventId": "1",
+      "category": "Histoire d'HETIC",
+      "value": "600",
+      "question": "Le nombre de spécialisations proposées en cycle Master à HETIC (Web, Data, Design, Marketing Digital, etc.)",
+      "answer": "Qu'est-ce que 5 ?"
+    },
+    {
+      "id": "4",
+      "eventId": "1",
+      "category": "Histoire d'HETIC",
+      "value": "800",
+      "question": "Ce label qualité délivré par la Commission des Titres d'Ingénieur que possède HETIC pour certains de ses programmes",
+      "answer": "Qu'est-ce que la certification RNCP niveau 7 ?"
+    },
+    {
+      "id": "32",
+      "eventId": "1",
+      "category": "Histoire d'HETIC",
+      "value": "800",
+      "question": "Ce label qualité délivré par la Commission des Titres d'Ingénieur que possède HETIC pour certains de ses programmes",
+      "answer": "Qu'est-ce que la certification RNCP niveau 7 ?"
+    },
+    {
+      "id": "5",
+      "eventId": "1",
+      "category": "Histoire d'HETIC",
+      "value": "1000",
+      "question": "Le nom complet de l'acronyme HETIC, rarement utilisé mais officiellement enregistré",
+      "answer": "Qu'est-ce que Hautes Études des Technologies de l'Information et de la Communication ?"
+    },
+    {
+      "id": "33",
+      "eventId": "1",
+      "category": "Histoire d'HETIC",
+      "value": "1200",
+      "question": "Ce titre, certifié par l'État au plus haut niveau (Niveau 7), est délivré à la fin du cursus Grande École.",
+      "answer": "Qu'est-ce que le titre d' \"Expert en Ingénierie et Management de la Communication Numérique\" ?"
+    },
+    {
+      "id": "34",
+      "eventId": "1",
+      "category": "Histoire d'HETIC",
+      "value": "1600",
+      "question": "Il est l'actuel directeur général d'HETIC et fait également partie des anciens élèves de l'école (promotion 2011).",
+      "answer": "Qui est Alexandre Sigoigne ?"
+    },
+    {
+      "id": "35",
+      "eventId": "1",
+      "category": "Histoire d'HETIC",
+      "value": "2000",
+      "question": "HETIC a été fondée par un trio illustrant sa nature hybride : un graphiste, un réalisateur/producteur et cet entrepreneur, aujourd'hui président de Galileo Global Education.",
+      "answer": "Qui est Marc-François Mignot-Mahon ?"
+    },
+    {
+      "id": "61",
+      "eventId": "2",
+      "category": "Histoire d'HETIC",
+      "value": "200",
+      "question": "Cette année marque la fondation de l'école HETIC à Montreuil",
+      "answer": "Qu'est-ce que 1998 ?"
+    },
+    {
+      "id": "62",
+      "eventId": "2",
+      "category": "Histoire d'HETIC",
+      "value": "400",
+      "question": "Ce quartier parisien limitrophe abrite le campus principal d'HETIC depuis sa création",
+      "answer": "Qu'est-ce que Montreuil ?"
+    },
+    {
+      "id": "91",
+      "eventId": "2",
+      "category": "Histoire d'HETIC",
+      "value": "400",
+      "question": "Ce quartier parisien limitrophe abrite le campus principal d'HETIC depuis sa création",
+      "answer": "Qu'est-ce que Montreuil ?"
+    },
+    {
+      "id": "63",
+      "eventId": "2",
+      "category": "Histoire d'HETIC",
+      "value": "600",
+      "question": "Le nombre de spécialisations proposées en cycle Master à HETIC (Web, Data, Design, Marketing Digital, etc.)",
+      "answer": "Qu'est-ce que 5 ?"
+    },
+    {
+      "id": "64",
+      "eventId": "2",
+      "category": "Histoire d'HETIC",
+      "value": "800",
+      "question": "Ce label qualité délivré par la Commission des Titres d'Ingénieur que possède HETIC pour certains de ses programmes",
+      "answer": "Qu'est-ce que la certification RNCP niveau 7 ?"
+    },
+    {
+      "id": "92",
+      "eventId": "2",
+      "category": "Histoire d'HETIC",
+      "value": "800",
+      "question": "Ce label qualité délivré par la Commission des Titres d'Ingénieur que possède HETIC pour certains de ses programmes",
+      "answer": "Qu'est-ce que la certification RNCP niveau 7 ?"
+    },
+    {
+      "id": "65",
+      "eventId": "2",
+      "category": "Histoire d'HETIC",
+      "value": "1000",
+      "question": "Le nom complet de l'acronyme HETIC, rarement utilisé mais officiellement enregistré",
+      "answer": "Qu'est-ce que Hautes Études des Technologies de l'Information et de la Communication ?"
+    },
+    {
+      "id": "93",
+      "eventId": "2",
+      "category": "Histoire d'HETIC",
+      "value": "1200",
+      "question": "C'est le nom du cofondateur de HETIC qui était réalisateur et producteur.",
+      "answer": "Qui est Jérôme Kanapa ?"
+    },
+    {
+      "id": "94",
+      "eventId": "2",
+      "category": "Histoire d'HETIC",
+      "value": "1600",
+      "question": "En 2008, le cursus central de HETIC devient accessible à ce niveau d'études.",
+      "answer": "Qu'est-ce que post-bac ?"
+    },
+    {
+      "id": "95",
+      "eventId": "2",
+      "category": "Histoire d'HETIC",
+      "value": "2000",
+      "question": "C'est le nombre d'années que HETIC a d'expérience dans l'enseignement des métiers du numérique.",
+      "answer": "Qu'est-ce que 20+ ans (ou plus de 20 ans) ?"
+    },
+    {
+      "id": "121",
+      "eventId": "3",
+      "category": "Histoire d'HETIC",
+      "value": "200",
+      "question": "Cette année marque la fondation de l'école HETIC à Montreuil",
+      "answer": "Qu'est-ce que 1998 ?"
+    },
+    {
+      "id": "122",
+      "eventId": "3",
+      "category": "Histoire d'HETIC",
+      "value": "400",
+      "question": "Ce quartier parisien limitrophe abrite le campus principal d'HETIC depuis sa création",
+      "answer": "Qu'est-ce que Montreuil ?"
+    },
+    {
+      "id": "151",
+      "eventId": "3",
+      "category": "Histoire d'HETIC",
+      "value": "400",
+      "question": "Ce quartier parisien limitrophe abrite le campus principal d'HETIC depuis sa création",
+      "answer": "Qu'est-ce que Montreuil ?"
+    },
+    {
+      "id": "123",
+      "eventId": "3",
+      "category": "Histoire d'HETIC",
+      "value": "600",
+      "question": "Le nombre de spécialisations proposées en cycle Master à HETIC (Web, Data, Design, Marketing Digital, etc.)",
+      "answer": "Qu'est-ce que 5 ?"
+    },
+    {
+      "id": "124",
+      "eventId": "3",
+      "category": "Histoire d'HETIC",
+      "value": "800",
+      "question": "Ce label qualité délivré par la Commission des Titres d'Ingénieur que possède HETIC pour certains de ses programmes",
+      "answer": "Qu'est-ce que la certification RNCP niveau 7 ?"
+    },
+    {
+      "id": "152",
+      "eventId": "3",
+      "category": "Histoire d'HETIC",
+      "value": "800",
+      "question": "Ce label qualité délivré par la Commission des Titres d'Ingénieur que possède HETIC pour certains de ses programmes",
+      "answer": "Qu'est-ce que la certification RNCP niveau 7 ?"
+    },
+    {
+      "id": "125",
+      "eventId": "3",
+      "category": "Histoire d'HETIC",
+      "value": "1000",
+      "question": "Le nom complet de l'acronyme HETIC, rarement utilisé mais officiellement enregistré",
+      "answer": "Qu'est-ce que Hautes Études des Technologies de l'Information et de la Communication ?"
+    },
+    {
+      "id": "153",
+      "eventId": "3",
+      "category": "Histoire d'HETIC",
+      "value": "1200",
+      "question": "C'est le nombre de métiers différents disponibles après HETIC.",
+      "answer": "Qu'est-ce que 70+ (ou plus de 70) ?"
+    },
+    {
+      "id": "154",
+      "eventId": "3",
+      "category": "Histoire d'HETIC",
+      "value": "1600",
+      "question": "C'est le nombre de promotions d'HETIC depuis sa fondation en 2002.",
+      "answer": "Qu'est-ce que 20+ (ou plus de 20) ?"
+    },
+    {
+      "id": "155",
+      "eventId": "3",
+      "category": "Histoire d'HETIC",
+      "value": "2000",
+      "question": "C'est le nombre d'étudiants actuellement inscrits à HETIC.",
+      "answer": "Qu'est-ce que 1200 ?"
+    },
+    {
+      "id": "181",
+      "eventId": "4",
+      "category": "Histoire d'HETIC",
+      "value": "200",
+      "question": "Cette année marque la fondation de l'école HETIC à Montreuil",
+      "answer": "Qu'est-ce que 1998 ?"
+    },
+    {
+      "id": "182",
+      "eventId": "4",
+      "category": "Histoire d'HETIC",
+      "value": "400",
+      "question": "Ce quartier parisien limitrophe abrite le campus principal d'HETIC depuis sa création",
+      "answer": "Qu'est-ce que Montreuil ?"
+    },
+    {
+      "id": "211",
+      "eventId": "4",
+      "category": "Histoire d'HETIC",
+      "value": "400",
+      "question": "Ce quartier parisien limitrophe abrite le campus principal d'HETIC depuis sa création",
+      "answer": "Qu'est-ce que Montreuil ?"
+    },
+    {
+      "id": "183",
+      "eventId": "4",
+      "category": "Histoire d'HETIC",
+      "value": "600",
+      "question": "Le nombre de spécialisations proposées en cycle Master à HETIC (Web, Data, Design, Marketing Digital, etc.)",
+      "answer": "Qu'est-ce que 5 ?"
+    },
+    {
+      "id": "184",
+      "eventId": "4",
+      "category": "Histoire d'HETIC",
+      "value": "800",
+      "question": "Ce label qualité délivré par la Commission des Titres d'Ingénieur que possède HETIC pour certains de ses programmes",
+      "answer": "Qu'est-ce que la certification RNCP niveau 7 ?"
+    },
+    {
+      "id": "212",
+      "eventId": "4",
+      "category": "Histoire d'HETIC",
+      "value": "800",
+      "question": "Ce label qualité délivré par la Commission des Titres d'Ingénieur que possède HETIC pour certains de ses programmes",
+      "answer": "Qu'est-ce que la certification RNCP niveau 7 ?"
+    },
+    {
+      "id": "185",
+      "eventId": "4",
+      "category": "Histoire d'HETIC",
+      "value": "1000",
+      "question": "Le nom complet de l'acronyme HETIC, rarement utilisé mais officiellement enregistré",
+      "answer": "Qu'est-ce que Hautes Études des Technologies de l'Information et de la Communication ?"
+    },
+    {
+      "id": "213",
+      "eventId": "4",
+      "category": "Histoire d'HETIC",
+      "value": "1200",
+      "question": "C'est le nombre d'alumni d'HETIC en poste dans les plus grandes entreprises tech.",
+      "answer": "Qu'est-ce que 1500+ ?"
+    },
+    {
+      "id": "214",
+      "eventId": "4",
+      "category": "Histoire d'HETIC",
+      "value": "1600",
+      "question": "C'est le nombre de stages effectués par les étudiants d'HETIC.",
+      "answer": "Qu'est-ce que 3000+ ?"
+    },
+    {
+      "id": "215",
+      "eventId": "4",
+      "category": "Histoire d'HETIC",
+      "value": "2000",
+      "question": "C'est le nombre d'entreprises différentes qui ont accueilli des stagiaires d'HETIC.",
+      "answer": "Qu'est-ce que 1000+ ?"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\teventId\tcategory\tvalue\tquestion\tanswer\n1\t1\tHistoire d'HETIC\t200\tCette année marque la fondation de l'école HETIC à Montreuil\tQu'est-ce que 1998 ?\n2\t1\tHistoire d'HETIC\t400\tCe quartier parisien limitrophe abrite le campus principal d'HETIC depuis sa création\tQu'est-ce que Montreuil ?\n31\t1\tHistoire d'HETIC\t400\tCe quartier parisien limitrophe abrite le campus principal d'HETIC depuis sa création\tQu'est-ce que Montreuil ?\n3\t1\tHistoire d'HETIC\t600\tLe nombre de spécialisations proposées en cycle Master à HETIC (Web, Data, Design, Marketing Digital, etc.)\tQu'est-ce que 5 ?\n4\t1\tHistoire d'HETIC\t800\tCe label qualité délivré par la Commission des Titres d'Ingénieur que possède HETIC pour certains de ses programmes\tQu'est-ce que la certification RNCP niveau 7 ?\n32\t1\tHistoire d'HETIC\t800\tCe label qualité délivré par la Commission des Titres d'Ingénieur que possède HETIC pour certains de ses programmes\tQu'est-ce que la certification RNCP niveau 7 ?\n5\t1\tHistoire d'HETIC\t1000\tLe nom complet de l'acronyme HETIC, rarement utilisé mais officiellement enregistré\tQu'est-ce que Hautes Études des Technologies de l'Information et de la Communication ?\n33\t1\tHistoire d'HETIC\t1200\tCe titre, certifié par l'État au plus haut niveau (Niveau 7), est délivré à la fin du cursus Grande École.\tQu'est-ce que le titre d' \"Expert en Ingénierie et Management de la Communication Numérique\" ?\n34\t1\tHistoire d'HETIC\t1600\tIl est l'actuel directeur général d'HETIC et fait également partie des anciens élèves de l'école (promotion 2011).\tQui est Alexandre Sigoigne ?\n35\t1\tHistoire d'HETIC\t2000\tHETIC a été fondée par un trio illustrant sa nature hybride : un graphiste, un réalisateur/producteur et cet entrepreneur, aujourd'hui président de Galileo Global Education.\tQui est Marc-François Mignot-Mahon ?\n61\t2\tHistoire d'HETIC\t200\tCette année marque la fondation de l'école HETIC à Montreuil\tQu'est-ce que 1998 ?\n62\t2\tHistoire d'HETIC\t400\tCe quartier parisien limitrophe abrite le campus principal d'HETIC depuis sa création\tQu'est-ce que Montreuil ?\n91\t2\tHistoire d'HETIC\t400\tCe quartier parisien limitrophe abrite le campus principal d'HETIC depuis sa création\tQu'est-ce que Montreuil ?\n63\t2\tHistoire d'HETIC\t600\tLe nombre de spécialisations proposées en cycle Master à HETIC (Web, Data, Design, Marketing Digital, etc.)\tQu'est-ce que 5 ?\n64\t2\tHistoire d'HETIC\t800\tCe label qualité délivré par la Commission des Titres d'Ingénieur que possède HETIC pour certains de ses programmes\tQu'est-ce que la certification RNCP niveau 7 ?\n92\t2\tHistoire d'HETIC\t800\tCe label qualité délivré par la Commission des Titres d'Ingénieur que possède HETIC pour certains de ses programmes\tQu'est-ce que la certification RNCP niveau 7 ?\n65\t2\tHistoire d'HETIC\t1000\tLe nom complet de l'acronyme HETIC, rarement utilisé mais officiellement enregistré\tQu'est-ce que Hautes Études des Technologies de l'Information et de la Communication ?\n93\t2\tHistoire d'HETIC\t1200\tC'est le nom du cofondateur de HETIC qui était réalisateur et producteur.\tQui est Jérôme Kanapa ?\n94\t2\tHistoire d'HETIC\t1600\tEn 2008, le cursus central de HETIC devient accessible à ce niveau d'études.\tQu'est-ce que post-bac ?\n95\t2\tHistoire d'HETIC\t2000\tC'est le nombre d'années que HETIC a d'expérience dans l'enseignement des métiers du numérique.\tQu'est-ce que 20+ ans (ou plus de 20 ans) ?\n121\t3\tHistoire d'HETIC\t200\tCette année marque la fondation de l'école HETIC à Montreuil\tQu'est-ce que 1998 ?\n122\t3\tHistoire d'HETIC\t400\tCe quartier parisien limitrophe abrite le campus principal d'HETIC depuis sa création\tQu'est-ce que Montreuil ?\n151\t3\tHistoire d'HETIC\t400\tCe quartier parisien limitrophe abrite le campus principal d'HETIC depuis sa création\tQu'est-ce que Montreuil ?\n123\t3\tHistoire d'HETIC\t600\tLe nombre de spécialisations proposées en cycle Master à HETIC (Web, Data, Design, Marketing Digital, etc.)\tQu'est-ce que 5 ?\n124\t3\tHistoire d'HETIC\t800\tCe label qualité délivré par la Commission des Titres d'Ingénieur que possède HETIC pour certains de ses programmes\tQu'est-ce que la certification RNCP niveau 7 ?\n152\t3\tHistoire d'HETIC\t800\tCe label qualité délivré par la Commission des Titres d'Ingénieur que possède HETIC pour certains de ses programmes\tQu'est-ce que la certification RNCP niveau 7 ?\n125\t3\tHistoire d'HETIC\t1000\tLe nom complet de l'acronyme HETIC, rarement utilisé mais officiellement enregistré\tQu'est-ce que Hautes Études des Technologies de l'Information et de la Communication ?\n153\t3\tHistoire d'HETIC\t1200\tC'est le nombre de métiers différents disponibles après HETIC.\tQu'est-ce que 70+ (ou plus de 70) ?\n154\t3\tHistoire d'HETIC\t1600\tC'est le nombre de promotions d'HETIC depuis sa fondation en 2002.\tQu'est-ce que 20+ (ou plus de 20) ?\n155\t3\tHistoire d'HETIC\t2000\tC'est le nombre d'étudiants actuellement inscrits à HETIC.\tQu'est-ce que 1200 ?\n181\t4\tHistoire d'HETIC\t200\tCette année marque la fondation de l'école HETIC à Montreuil\tQu'est-ce que 1998 ?\n182\t4\tHistoire d'HETIC\t400\tCe quartier parisien limitrophe abrite le campus principal d'HETIC depuis sa création\tQu'est-ce que Montreuil ?\n211\t4\tHistoire d'HETIC\t400\tCe quartier parisien limitrophe abrite le campus principal d'HETIC depuis sa création\tQu'est-ce que Montreuil ?\n183\t4\tHistoire d'HETIC\t600\tLe nombre de spécialisations proposées en cycle Master à HETIC (Web, Data, Design, Marketing Digital, etc.)\tQu'est-ce que 5 ?\n184\t4\tHistoire d'HETIC\t800\tCe label qualité délivré par la Commission des Titres d'Ingénieur que possède HETIC pour certains de ses programmes\tQu'est-ce que la certification RNCP niveau 7 ?\n212\t4\tHistoire d'HETIC\t800\tCe label qualité délivré par la Commission des Titres d'Ingénieur que possède HETIC pour certains de ses programmes\tQu'est-ce que la certification RNCP niveau 7 ?\n185\t4\tHistoire d'HETIC\t1000\tLe nom complet de l'acronyme HETIC, rarement utilisé mais officiellement enregistré\tQu'est-ce que Hautes Études des Technologies de l'Information et de la Communication ?\n213\t4\tHistoire d'HETIC\t1200\tC'est le nombre d'alumni d'HETIC en poste dans les plus grandes entreprises tech.\tQu'est-ce que 1500+ ?\n214\t4\tHistoire d'HETIC\t1600\tC'est le nombre de stages effectués par les étudiants d'HETIC.\tQu'est-ce que 3000+ ?\n215\t4\tHistoire d'HETIC\t2000\tC'est le nombre d'entreprises différentes qui ont accueilli des stagiaires d'HETIC.\tQu'est-ce que 1000+ ?\n",
+  "stderr": "",
+  "execution_time_ms": 61
+}

@@ -1,0 +1,8 @@
+{
+  "query": "-- Correction de la question à 800€ du Jour 1 (Histoire d'HETIC)\nUPDATE questions \nSET question = \"Le nom du Bureau Des Étudiants d'HETIC, connu pour organiser les événements et soirées de l'école\",\n    answer = \"Qu'est-ce que le BDE HETIC ?\"\nWHERE category = \"Histoire d'HETIC\" AND value = 800 AND day = 1;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3FUuSmx6ePByX4k.a47ebae9a78c --database mKyCAkvUyHbpVXsGoSVwxt --execute -- Correction de la question à 800€ du Jour 1 (Histoire d'HETIC)\nUPDATE questions \nSET question = \"Le nom du Bureau Des Étudiants d'HETIC, connu pour organiser les événements et soirées de l'école\",\n    answer = \"Qu'est-ce que le BDE HETIC ?\"\nWHERE category = \"Histoire d'HETIC\" AND value = 800 AND day = 1;",
+  "returncode": 1,
+  "logs": [
+    "ERROR 1054 (42S22) at line 2: Unknown column 'day' in 'where clause'"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "query": "-- Correction Question 200€ Jour 1 (Histoire d'HETIC) - Ajouter indice Coupe du Monde\nUPDATE questions \nSET question = \"L'année de fondation d'HETIC à Montreuil, la même année que la victoire de la France à la Coupe du Monde de football\"\nWHERE category = \"Histoire d'HETIC\" AND value = 200 AND eventId = 1 AND round = 'round1';\n\n-- Correction Question 600€ Jour 1 (Histoire d'HETIC) - Remplacer par question sur premier diplôme\nUPDATE questions \nSET question = \"L'année du premier diplôme décerné par HETIC, cinq ans après sa fondation en 1998\",\n    answer = \"Qu'est-ce que 2003 ?\"\nWHERE category = \"Histoire d'HETIC\" AND value = 600 AND eventId = 1 AND round = 'round1';",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3FUuSmx6ePByX4k.a47ebae9a78c --database mKyCAkvUyHbpVXsGoSVwxt --execute -- Correction Question 200€ Jour 1 (Histoire d'HETIC) - Ajouter indice Coupe du Monde\nUPDATE questions \nSET question = \"L'année de fondation d'HETIC à Montreuil, la même année que la victoire de la France à la Coupe du Monde de football\"\nWHERE category = \"Histoire d'HETIC\" AND value = 200 AND eventId = 1 AND round = 'round1';\n\n-- Correction Question 600€ Jour 1 (Histoire d'HETIC) - Remplacer par question sur premier diplôme\nUPDATE questions \nSET question = \"L'année du premier diplôme décerné par HETIC, cinq ans après sa fondation en 1998\",\n    answer = \"Qu'est-ce que 2003 ?\"\nWHERE category = \"Histoire d'HETIC\" AND value = 600 AND eventId = 1 AND round = 'round1';",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 75
+}
